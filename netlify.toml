@@ -165,6 +165,20 @@
   status = 200
   force = true
 
+# Agentic Mini-Stores and Mini-Programs (29 Nov 2026): the static storefront page and each one's A2A agent
+# (signed agent card and JSON-RPC), served by the PoC on Vercel.
+[[redirects]]
+  from = "/mini/*"
+  to = "https://foyu-poc-web.vercel.app/mini/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/a2a/*"
+  to = "https://foyu-poc-web.vercel.app/a2a/:splat"
+  status = 200
+  force = true
+
 # Section web addresses (27 Nov 2026): lowercase, hyphenated, business words, one per section and persona.
 # Each serves the one-page site, which opens that persona and scrolls to the section (the page script maps the word to the section).
 # Consumer: /how-it-works /why-agentic-shopping /use-cases /faq /join
